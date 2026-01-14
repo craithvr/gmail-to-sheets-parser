@@ -1,0 +1,38 @@
+From: CloudHost Services <invoices@cloudhost.io>
+Subject: Your CloudHost Invoice - Ref #78542
+Date: January 12, 2024
+
+Hello,
+
+Your monthly hosting invoice is ready.
+
+===========================================
+INVOICE DETAILS
+===========================================
+
+Reference: 78542
+Billing Period: December 1-31, 2023
+Account: Premium Hosting Plan
+
+Services:
+  - Dedicated Server (2x vCPU, 8GB RAM).......$149.00
+  - Additional Storage (500GB).................$45.00
+  - SSL Certificate (Wildcard).................$12.00
+  - DDoS Protection............................$25.00
+  - Backup Service (Daily).....................$18.00
+
+===========================================
+                          Subtotal: $249.00
+                          Tax (0%):   $0.00
+                        ---------------------
+                        TOTAL: $249.00 USD
+===========================================
+
+Payment is due within 15 days.
+
+Auto-pay is enabled on your account. Your card ending in 4242
+will be charged on January 27, 2024.
+
+Questions? Reply to this email or visit support.cloudhost.io
+
+- The CloudHost Team

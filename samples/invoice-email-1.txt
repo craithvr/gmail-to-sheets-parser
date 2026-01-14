@@ -1,0 +1,32 @@
+From: Acme Corp Billing <billing@acmecorp.com>
+Subject: Invoice #INV-2024-0042 - Monthly Services
+Date: January 10, 2024
+
+Dear Customer,
+
+Thank you for your business with Acme Corp.
+
+Please find below the details of your invoice:
+
+Invoice Number: INV-2024-0042
+Invoice Date: January 10, 2024
+Due Date: January 25, 2024
+
+Description: Monthly SaaS Subscription - Pro Plan
+Quantity: 1
+Unit Price: $299.00
+
+Subtotal: $299.00
+Tax (8%): $23.92
+--------------------------
+Total Amount Due: $322.92
+
+Payment Methods:
+- Credit Card: Visit our portal at billing.acmecorp.com
+- Wire Transfer: Contact accounts@acmecorp.com for details
+
+Thank you for choosing Acme Corp!
+
+Best regards,
+Acme Corp Billing Team
+billing@acmecorp.com

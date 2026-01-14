@@ -1,0 +1,42 @@
+From: "Design Studio Pro" <accounts@designstudiopro.com>
+Subject: Payment Receipt - Project Milestone #3
+Date: January 15, 2024
+
+Hi there,
+
+This email confirms payment received for your project.
+
+╔══════════════════════════════════════════════╗
+║              INVOICE / RECEIPT               ║
+╠══════════════════════════════════════════════╣
+║  Invoice No:     2024-DSP-0891               ║
+║  Project:        Website Redesign            ║
+║  Client:         Tech Startup Inc.           ║
+║  Milestone:      Phase 3 - Development       ║
+╠══════════════════════════════════════════════╣
+║                                              ║
+║  Design Work (40 hrs @ $75/hr)    $3,000.00  ║
+║  Development (60 hrs @ $100/hr)   $6,000.00  ║
+║  Project Management               $1,500.00  ║
+║                                              ║
+║  ────────────────────────────────────────    ║
+║  Subtotal                        $10,500.00  ║
+║  Discount (10%)                  -$1,050.00  ║
+║  ────────────────────────────────────────    ║
+║  Amount Due:                      $9,450.00  ║
+║                                              ║
+║  Payment Status: PAID                        ║
+║  Payment Date: January 14, 2024              ║
+║  Payment Method: Bank Transfer               ║
+╚══════════════════════════════════════════════╝
+
+Thank you for your prompt payment!
+
+Next milestone payment of $8,500.00 will be due upon
+completion of Phase 4 (Testing & QA).
+
+Best regards,
+Sarah Johnson
+Design Studio Pro
+accounts@designstudiopro.com
++1 (555) 123-4567

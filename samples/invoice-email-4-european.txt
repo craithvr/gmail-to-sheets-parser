@@ -1,0 +1,37 @@
+From: München Software GmbH <rechnungen@muenchen-software.de>
+Subject: Rechnung / Invoice EUR-2024-00156
+Date: January 8, 2024
+
+Sehr geehrte Damen und Herren / Dear Customer,
+
+Anbei Ihre Rechnung / Please find your invoice attached.
+
+─────────────────────────────────────────────
+RECHNUNG / INVOICE
+─────────────────────────────────────────────
+
+Rechnungsnummer / Invoice Number: EUR-2024-00156
+Datum / Date: 08.01.2024
+Fällig / Due: 22.01.2024
+
+Beschreibung / Description:
+Enterprise Software License - Annual Renewal
+Support & Maintenance Package (12 months)
+
+─────────────────────────────────────────────
+
+Nettobetrag / Net Amount:      €4.200,00
+USt./VAT (19%):                  €798,00
+─────────────────────────────────────────────
+Gesamtbetrag / Total:          €4.998,00 EUR
+─────────────────────────────────────────────
+
+Zahlungsdetails / Payment Details:
+Bank: Deutsche Bank AG
+IBAN: DE89 3704 0044 0532 0130 00
+BIC: COBADEFFXXX
+Reference: EUR-2024-00156
+
+Mit freundlichen Grüßen / Best regards,
+München Software GmbH
+Finanzabteilung / Finance Department
